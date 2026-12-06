@@ -84,5 +84,18 @@ h1, h2, h3, p {
   width: 80px;               
   height: auto;
 }
-
-
+.card {
+  margin-top: 48px;
+  margin-left: 48px;
+}
+.card-body {
+  background-color: #292e33;
+  color: #fff;
+}
+.bg-roxo {
+  background-color: #7038F8 !important;
+}
+.card-title{
+    font-size: 20px;
+    font-weight: bold;
+}
