@@ -99,3 +99,6 @@ h1, h2, h3, p {
     font-size: 20px;
     font-weight: bold;
 }
+.bg-laranja{
+  background-color: rgb(248, 146, 29);
+}
